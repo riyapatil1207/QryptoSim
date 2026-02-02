@@ -10,3 +10,4 @@ print("Hello")
 # save the file first
 
 # using that we are commiting the project msg is mandatory
+# the sync msg actaully push the code to the github
